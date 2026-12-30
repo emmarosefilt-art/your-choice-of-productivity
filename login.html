@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connexion à votre compte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="login">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="profile-link" href="login.html" aria-label="Compte">
+          <img src="pic2.jpg" alt="" />
+        </a>
+        <div class="brand-wrap">
+          <div class="brand-mark">Y</div>
+          <div>
+            <p class="eyebrow">focus & flow</p>
+            <h1>Your choice of productivity</h1>
+          </div>
+        </div>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="accueil.html">Accueil</a>
+          <a href="a-propos.html">À propos</a>
+          <a href="mes-travaux.html">Mes travaux</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="panel account-header">
+          <div class="account-header-row">
+            <div class="panel-header compact-header">
+              <span class="badge">Compte</span>
+              <h3>Connexion à votre compte</h3>
+            </div>
+            <form id="authForm" class="auth-form header-auth-form">
+              <label>
+                <span>Email</span>
+                <input id="emailInput" type="email" placeholder="vous@example.com" required />
+              </label>
+              <label>
+                <span>Mot de passe</span>
+                <input id="passwordInput" type="password" placeholder="••••••••" required />
+              </label>
+              <div class="button-row">
+                <button type="submit" class="primary-btn">Créer un compte</button>
+                <button type="button" id="loginBtn" class="secondary-btn">Se connecter</button>
+              </div>
+            </form>
+          </div>
+          <p id="accountMessage" class="account-message">
+            Créez un compte pour enregistrer vos plans.
+          </p>
+          <button id="logoutBtn" class="ghost-btn hidden">Se déconnecter</button>
+        </section>
+      </main>
+    </div>
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

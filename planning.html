@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your choice of productivity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="planner">
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="profile-link" href="login.html" aria-label="Se connecter à votre compte">
+          <img src="pic2.jpg" alt="" />
+        </a>
+
+        <div class="brand-wrap">
+          <img class="brand-logo" src="logo.png" alt="Your Choice of Productivity" />
+          <div>
+            <p class="eyebrow">focus & flow</p>
+            <h1>Your choice of productivity</h1>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="accueil.html">Main page</a>
+          <a class="active" href="planning.html">Schedule</a>
+          <a href="journal.html">Journal</a>
+        </nav>
+
+      </header>
+
+      <main class="planner-layout">
+        <section class="dashboard-grid">
+          <div class="panel planner-panel">
+            <div class="panel-header">
+              <span class="badge">Schedule</span>
+              <h3>Plan a new moment</h3>
+            </div>
+
+            <form id="planForm" class="plan-form">
+              <label>
+                <span>Plan title</span>
+                <input
+                  id="titleInput"
+                  type="text"
+                  placeholder="Coffee catch-up, studio session..."
+                  required
+                />
+              </label>
+
+              <div class="split-row">
+                <label>
+                  <span>Date</span>
+                  <input id="dateInput" type="date" required />
+                </label>
+                <label>
+                  <span>Time</span>
+                  <input id="timeInput" type="time" required />
+                </label>
+              </div>
+
+              <label>
+                <span>Notes</span>
+                <textarea
+                  id="notesInput"
+                  rows="4"
+                  placeholder="Write a quick note, location or intention..."
+                ></textarea>
+              </label>
+
+              <div class="reminder-box">
+                <p>Remind me:</p>
+                <label
+                  ><input type="checkbox" data-reminder="day" checked /> 1 day
+                  before</label
+                >
+                <label
+                  ><input type="checkbox" data-reminder="hours2" checked /> 2
+                  hours before</label
+                >
+                <label
+                  ><input type="checkbox" data-reminder="minutes30" checked />
+                  30 minutes before</label
+                >
+              </div>
+
+              <button type="submit" class="primary-btn wide-btn">
+                Save plan
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <section class="panel schedule-panel">
+          <div class="panel-header">
+            <span class="badge">Upcoming</span>
+            <h3>Your cozy schedule</h3>
+          </div>
+
+          <div id="taskList" class="task-list" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+
+    <div
+      id="toastContainer"
+      class="toast-container"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
